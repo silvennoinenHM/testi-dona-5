@@ -1,0 +1,296 @@
+/* ------------------------------
+   YLEINEN
+--------------------------------*/
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #333333;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ------------------------------
+   NAVIGAATIO
+--------------------------------*/
+.navbar-brand.brand-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 32px !important;   /* desktop */
+  color: #d47aa8 !important;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .navbar-brand.brand-title {
+    font-size: 20px !important; /* mobiili */
+  }
+}
+
+.nav-link {
+  font-weight: 600;
+  color: #333 !important;
+}
+
+/* ------------------------------
+   DONITSISADE
+--------------------------------*/
+#donitsi-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.donitsi-fall {
+  position: absolute;
+  top: -120px;
+  width: 40px;
+  animation: fall linear infinite;
+  opacity: 0.9;
+  z-index: -1;
+}
+
+@keyframes fall {
+  0% { transform: translateY(-150px) rotate(0deg); }
+  100% { transform: translateY(120vh) rotate(360deg); }
+}
+
+/* ------------------------------
+   ETUSIVU – KAARIOTSIKKO
+--------------------------------*/
+.title-wrapper {
+  text-align: center;
+  margin-top: 40px;
+  position: relative;
+  z-index: 10;
+}
+
+.arc-title {
+  width: 100%;
+  max-width: 600px;
+}
+
+.arc-title text {
+  font-family: 'Great Vibes', cursive;
+  font-size: 70px;
+  fill: #333333;
+}
+
+@media (max-width: 600px) {
+  .arc-title text {
+    font-size: 48px;
+  }
+}
+
+/* ------------------------------
+   HERO-KUVA
+--------------------------------*/
+.hero-img {
+  width: 100%;
+  max-width: 900px;
+  display: block;
+  margin: 40px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+  position: relative;
+  z-index: 10;
+}
+
+.hero-subtitle {
+  text-align: center;
+  font-size: 26px;
+  color: #555555;
+  margin-top: -10px;
+  position: relative;
+  z-index: 10;
+}
+
+/* ------------------------------
+   NAPPI
+--------------------------------*/
+.hero-btn,
+.btn-primary {
+  background-color: #f7c9dd;
+  border: none;
+  color: #333;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 14px 32px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero-btn:hover,
+.btn-primary:hover {
+  background-color: #f3b3d0;
+}
+.hero-btn {
+  display: block;
+  width: fit-content;
+  margin: 30px auto;   /* tämä keskittää napin */
+  padding: 14px 32px;
+  background: #f7c9dd;
+  color: #333;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #f3b3d0;
+}
+
+/* ------------------------------
+   FOOTER
+--------------------------------*/
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #333333;
+  margin-top: 40px;
+  position: relative;
+  z-index: 10;
+}
+
+/* ------------------------------
+   PINKIT LAATIKOT
+--------------------------------*/
+.pink-box,
+.pink-card {
+  background-color: #fde6f1;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.pink-card:hover {
+  background-color: #f9d1e7;
+}
+
+/* ------------------------------
+   ABOUT-SIVU
+--------------------------------*/
+.about-img {
+  max-width: 500px;
+  border-radius: 15px;
+  padding: 10px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ------------------------------
+   GALLERIA-KORTIT
+--------------------------------*/
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: none;
+  border-radius: 15px;
+  background-color: #fde6f1;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+  background-color: #f9d1e7;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.scrunchie-name {
+  font-family: 'Great Vibes', cursive;
+  font-size: 36px;
+  text-align: center;
+  color: #c06b8e;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scrunchie-desc {
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  min-height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.card .btn {
+  margin-top: auto;
+}
+
+/* ------------------------------
+   CONTACT-SIVU
+--------------------------------*/
+.contact-box {
+  background-color: #fde6f1;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Taustadonitsi */
+.zigzag-donut,
+.index-donut {
+  position: fixed;
+  width: 180px;
+  top: 0;
+  left: 0;
+  opacity: 0.95;
+  z-index: -1;
+  pointer-events: none;
+  animation: zigzag 12s linear infinite;
+}
+
+@keyframes zigzag {
+  0%   { transform: translate(0vw, 0vh); }
+  20%  { transform: translate(70vw, 10vh); }
+  40%  { transform: translate(10vw, 40vh); }
+  60%  { transform: translate(80vw, 60vh); }
+  80%  { transform: translate(20vw, 85vh); }
+  100% { transform: translate(0vw, 0vh); }
+}
+.hero-btn {
+  display: block;
+  margin: 30px auto;
+}
+/* Galleria – korttien tasaukset */
+.scrunchie-name {
+  font-family: 'Great Vibes', cursive;
+  font-size: 32px;
+  color: #c06b8e;
+  text-align: center;
+
+  min-height: 70px;          /* yhtenäinen korkeus nimille */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scrunchie-desc {
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+
+  min-height: 140px;         /* yhtenäinen korkeus kuvauksille */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
